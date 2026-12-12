@@ -1,9 +1,16 @@
 # mp3-player
-a simple python mp3 player
+### a simple python mp3 player
 
 
-Q: Why are you making this?
-A: I'm bored and want to improve at programming
+## Questions/Answers    
+Q: Why are you making this?\
+A: I'm bored and want to improve at programming.
 
-Q: This sucks
-A: I know
+Q: This sucks.\
+A: I know.
+
+Q: Does it use AI?\
+A: Nope.
+
+Q: What features are planned?
+A: Playlists, Volume slider, URL's to add songs, a full GUI and more!
