@@ -1,5 +1,5 @@
 # mp3-player
--# a simple python mp3 player
+a simple python mp3 player
 
 
 Q: Why are you making this?
