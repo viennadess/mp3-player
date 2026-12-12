@@ -12,5 +12,5 @@ A: I know.
 Q: Does it use AI?\
 A: Nope.
 
-Q: What features are planned?
+Q: What features are planned?\
 A: Playlists, Volume slider, URL's to add songs, a full GUI and more!
