@@ -2,6 +2,7 @@ import os
 os.environ["PYGAME_HIDE_SUPPORT_PROMPT"] = "hide"
 import pygame
 
+
 def play_music(folder, song_name):
 
     file_path = os.path.join(folder, song_name)
@@ -14,7 +15,7 @@ def play_music(folder, song_name):
     pygame.mixer.music.play()
 
     print(f"\nNow playing {song_name}")
-    print("Commands: [P]ause, [R]esume, [S]top")
+    print("Commands: [P]ause, [R]esume, [E]nd, [L]oop, [V]olume") #[S]huffle, [Q]ueue,
 
     while True:
 
@@ -25,9 +26,22 @@ def play_music(folder, song_name):
         elif command == "R":
             pygame.mixer.music.unpause()
             print("Resume")
-        elif command == "S":
+        elif command == "L":
+            pygame.mixer.music.play(-1)
+            print("Looping")
+        elif command == "V":
+            startvolume: float = float(input("Enter Volume (0-100): "))
+            volume = startvolume/100
+            if 0 <= startvolume <= 100:
+                pygame.mixer.music.set_volume(volume)
+                print("Volume set to " + str(startvolume))
+            elif 0 >= startvolume >= 100:
+                print("Volume out of range")
+            else:
+                print("Invalid character")
+        elif command == "E":
             pygame.mixer.music.stop()
-            print("Stopped")
+            print("Ended song")
             return
         else:
             print("Invalid command")
