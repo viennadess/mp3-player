@@ -60,16 +60,17 @@ def main():
         print(f"Folder {folder} not found")
         return
 
-    mp3_files = [file for file in os.listdir(folder) if file.endswith(".mp3")]
+    music_files = [file for file in os.listdir(folder) if file.endswith((".mp3",  ".ogg", ".wav"))]
 
-    if not mp3_files:
-        print("No .mp3 files found")
+    
+    if not music_files:
+        print("No valid files found, please place them inside the music folder.\n For example: .mp3, .ogg, or .wav")
 
     while True:
-        print("***** MP3 PLAYER *****")
+        print("-~ My Music Terminal ~-")
         print("My song list:")
 
-        for index, song in enumerate(mp3_files, start=1):
+        for index, song in enumerate(music_files, start=1):
             print(f"{index}. {song}")
 
         choice_input = input("\nEnter the song # to play (or 'Q' to quit): ")
@@ -84,8 +85,8 @@ def main():
 
         choice = int(choice_input) - 1
 
-        if 0 <= choice < len(mp3_files):
-            play_music(folder, mp3_files[choice])
+        if 0 <= choice < len(music_files):
+            play_music(folder, music_files[choice])
         else:
             print("Invalid choice")
 
@@ -94,3 +95,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
