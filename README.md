@@ -13,7 +13,7 @@ Q: Does it use AI?\
 A: Nope.
 
 Q: What features are planned?\
-A: Playlists, Volume slider, URL's to add songs, a full GUI and more!
+A: Playlists, ~~Volume slider~~, URL's to add songs, a full GUI and more!
 
 Q: Will you add support for Mac and Linux?\
 A: Unsure on if i'll be able to, but if you are interested enough you can download the .py file instead
