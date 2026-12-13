@@ -1,5 +1,5 @@
-# mp3-player
-### a simple python mp3 player
+# -~ my music terminal ~-
+### a simple python music player based in your own terminal
 
 
 ## Questions/Answers    
