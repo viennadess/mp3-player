@@ -3,6 +3,8 @@
 
 i have been trying to gather the motivation to learn python for a while, but trying to learn from youtube and books is extremely boring. thats why im working on this project
 
+it currently allows you to play, pause, resume and stop music. you can also loop songs and change the volume. it supports .mp3, .ogg, and .wav files
+
 
 ## Questions/Answers    
 Q: Why are you making this?\
